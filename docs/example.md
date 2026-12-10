@@ -2,4 +2,6 @@
 
 This is an example of adding a file using GitHub Editor.
 
-Sometimes spelling mistakes occur. 
+Somtims splling mistkes ocur. 
+
+I notded
